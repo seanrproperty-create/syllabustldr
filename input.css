@@ -1,3 +1,6 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Reserve two lines for the header tagline so the web font swapping in does not push the page down */
+@media (max-width:639px){header a p{min-height:2rem}}
